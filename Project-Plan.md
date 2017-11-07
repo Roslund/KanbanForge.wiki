@@ -46,6 +46,10 @@ The following items (at least) should be addressed:
       * Wednesday, 08:00 – 12:00
       * Friday, 10:00 – 12:00
   * **Planned effort per member for each week in the project (should sum up to roughly 150 hours per student, which includes all project work e.g. scheduled presentations etc.), and known absences**
+    * Known Absences:
+      * Robert Duras – 2017-11-06
+      * André Caldegren – 2017-11-06
+      * André Caldegren – 2017-11-07
   * **Deliverables, deadlines and milestones, both external (e.g. defined by the steering group) and internal (decided by the group). Activities you have already defined (meetings and presentations, presentation preparation, documentation, etc.), when they are planned and how much effort they will require. A Gantt chart can be a good way to present an overview.**
   * **Quality assurance (any planned activities or routines for ensuring quality, both regarding the final product and other deliverables)**
 
