@@ -1,0 +1,20 @@
+Purpose: The reader should quickly get a general understanding of what the project is about, and some basic facts such as who the customer is, who is in the group, and what is the timeplan for the project. The document should also describe how the work will be organized. Finally, the document should also list the initial backlog, i.e. the initial list of features defining the functionality the client wants.
+
+The following items (at least) should be addressed: 
+* Introduction (who is the client, what is the project about)
+
+* Project organization
+  * Project group (members, contact info, roles or responsibilities)
+  * Organization and communication (how and when will you meet, other forms of contact, other routines (e.g. how should worked hours and results be reported), configuration management)
+  * Planned effort per member for each week in the project (should sum up to roughly 150 hours per student, which includes all project work e.g. scheduled presentations etc.), and known absences
+  * Deliverables, deadlines and milestones, both external (e.g. defined by the steering group) and internal (decided by the group). Activities you have already defined (meetings and presentations, presentation preparation, documentation, etc.), when they are planned and how much effort they will require. A Gantt chart can be a good way to present an overview.
+  * Quality assurance (any planned activities or routines for ensuring quality, both regarding the final product and other deliverables)
+
+* Description of the system to be developed
+  * High level description of the domain and the problem
+  * Description of existing systems, if the project is about extending or improving something that exists, or the context i.e., any existing or planned entities that the developed system should interact with but which will not be developed in the project (for example physical equipment, or an existing database).
+  * High-level description of the desired functionality, for example captured by a use-case diagram (note, however, that you probably don't have enough knowledge at this point to include detailed descriptions of each use-case).
+  * If needed, you can also list additional functional or non-functional requirements that are not covered by the backlog. 
+
+* Initial project backlog
+  * The initial list of system features to be implemented. Define priority/importance for each entry in the backlog, and a rough effort estimation in person-hours. Try to define individual implementable user features, rather than development/implementation tasks. Formulating them as user stories can help: "As (who), I want to (what) so that (why)".
