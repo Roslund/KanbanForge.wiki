@@ -41,10 +41,10 @@ The following items (at least) should be addressed:
     * Communication: Group communication happens via Trello
     * Project Meetings: The group has weekly project meetings where they discuss 
     * Weekly meetings are held on: 
-      * Monday 13:00 – 17:00
-      * Tuesday 13:00 – 17:00
-      * Wednesday 08:00 – 12:00
-      * Friday 10:00 – 12:00
+      * Monday, 13:00 – 17:00
+      * Tuesday, 13:00 – 17:00
+      * Wednesday, 08:00 – 12:00
+      * Friday, 10:00 – 12:00
   * **Planned effort per member for each week in the project (should sum up to roughly 150 hours per student, which includes all project work e.g. scheduled presentations etc.), and known absences**
   * **Deliverables, deadlines and milestones, both external (e.g. defined by the steering group) and internal (decided by the group). Activities you have already defined (meetings and presentations, presentation preparation, documentation, etc.), when they are planned and how much effort they will require. A Gantt chart can be a good way to present an overview.**
   * **Quality assurance (any planned activities or routines for ensuring quality, both regarding the final product and other deliverables)**
