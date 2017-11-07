@@ -10,7 +10,7 @@ The following items (at least) should be addressed:
       * Role: ?
       * Responsibilities: ?
     * Amer Surkovic 
-      * Contact Info: ?
+      * Contact Info: a.surkovic.ba@ieee.org
       * Role: ?
       * Responsibilities: ?
     * Anton Roslund 
