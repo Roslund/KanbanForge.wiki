@@ -14,11 +14,11 @@ The following items (at least) should be addressed:
       * Role: ?
       * Responsibilities: ?
     * Anton Roslund 
-      * Contact Info: ?
-      * Role: ?
+      * Contact Info: ard15003@student.mdh.se Anton.Roslund@minit.nu 072-001 01 80
+      * Role: Project Manager
       * Responsibilities: ?
     * André Caldegren 
-      * Contact Info: ?
+      * Contact Info: acn15007@student.mdh.se
       * Role: ?
       * Responsibilities: ?
     * Robert Duras 
