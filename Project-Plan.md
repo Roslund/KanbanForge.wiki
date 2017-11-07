@@ -6,7 +6,7 @@ The following items (at least) should be addressed:
 * **Project organization**
   * **Project group (members, contact info, roles or responsibilities)** 
     * Dzana Hanic 
-      * Contact Info: ?
+      * Contact Info: dzana.1h@gmail.com
       * Role: ?
       * Responsibilities: ?
     * Amer Surkovic 
