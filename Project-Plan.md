@@ -11,7 +11,7 @@ The following items (at least) should be addressed:
       * Responsibilities: ?
     * Amer Surkovic 
       * Contact Info: a.surkovic.ba@ieee.org
-      * Role: ?
+      * Role: Configuration management 
       * Responsibilities: ?
     * Anton Roslund 
       * Contact Info: ard15003@student.mdh.se Anton.Roslund@minit.nu 072-001 01 80
