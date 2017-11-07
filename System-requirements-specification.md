@@ -10,3 +10,6 @@ Login should be available with credentials used from TeamForge REST API. All use
 
 State of Kanban board should be saved with each change.
 
+It should be possible to host a web page on Linux (using web server like nginx).
+
+No syncs back to TeamForge should be done.
