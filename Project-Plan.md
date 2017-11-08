@@ -34,7 +34,7 @@
       * Role: ?
       * Responsibilities: ?
     * Kevin Oswaldo Cabrera Navarro 
-      * Contact Info: ?
+      * Contact Info: kco17001@student.mdh.se
       * Role: ?
       * Responsibilities: ?
     * Jawid Nasiri 
