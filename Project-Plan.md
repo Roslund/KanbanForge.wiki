@@ -1,7 +1,9 @@
 **Purpose:** The reader should quickly get a general understanding of what the project is about, and some basic facts such as who the customer is, who is in the group, and what is the timeplan for the project. The document should also describe how the work will be organized. Finally, the document should also list the initial backlog, i.e. the initial list of features defining the functionality the client wants.
 
 The following items (at least) should be addressed: 
-* **Introduction (who is the client, what is the project about)**
+* **Introduction (who is the client, what is the project about)**  
+  This project centers around creating a digital Kanban board for the client, ABB Ports. They currently use Collabnet’s platform called TeamForge for issue and change management. The client feels that this doesn’t give them enough visibility over the project.  
+  The goal for the project is to create a digital Kanban board that helps ABB Ports visualize the data that’s in TeamForge. This visualized data will then help the teams and team leaders make better and more efficient decisions.
 
 * **Project organization**
   * **Project group (members, contact info, roles or responsibilities)** 
