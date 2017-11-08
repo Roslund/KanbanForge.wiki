@@ -27,7 +27,7 @@
       * Responsibilities: ?
     * Robert Duras 
       * Contact Info: rds15001@student.mdh.se
-      * Role: ?
+      * Role: Wiki Editor/Organizer
       * Responsibilities: ?
     * Noah Gustavsson 
       * Contact Info: ?
