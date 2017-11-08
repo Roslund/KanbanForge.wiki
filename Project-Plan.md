@@ -1,3 +1,5 @@
+# Don't touch. We'll edit it google docs for now..
+
 **Purpose:** The reader should quickly get a general understanding of what the project is about, and some basic facts such as who the customer is, who is in the group, and what is the timeplan for the project. The document should also describe how the work will be organized. Finally, the document should also list the initial backlog, i.e. the initial list of features defining the functionality the client wants.
 
 **_The following items (at least) should be addressed:_**  
