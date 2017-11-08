@@ -42,11 +42,11 @@
       * Role: ?
       * Responsibilities: ?
   * _Organization and communication (how and when will you meet, other forms of contact, other routines (e.g. how should worked hours and results be reported), configuration management)_  
-      Communication: Group communication happens via Trello  
-      Organization: To keep track of when and where meetings are to be held the group uses Google Calendar  
-      Project Meetings: The group has weekly project meetings where they discuss the project and what to do next   
+      **Communication:** Group communication happens via Trello  
+      **Organization:** To keep track of when and where meetings are to be held the group uses Google Calendar  
+      **Project Meetings:** The group has weekly project meetings where they discuss the project and what to do next   
       
-      Weekly meetings are held on:  
+      **Weekly meetings are held on:**  
       * Monday, 13:00 – 17:00
       * Tuesday, 13:00 – 17:00
       * Wednesday, 08:00 – 12:00
