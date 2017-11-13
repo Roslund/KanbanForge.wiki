@@ -25,7 +25,7 @@
       * Responsibilities: ?
     * André Caldegren 
       * Contact Info: acn15007@student.mdh.se
-      * Role: ?
+      * Role: Developer
       * Responsibilities: ?
     * Robert Duras 
       * Contact Info: rds15001@student.mdh.se
@@ -41,8 +41,8 @@
       * Responsibilities: ?
     * Jawid Nasiri 
       * Contact Info: ?
-      * Role: ?
-      * Responsibilities: ?
+      * Role: Secretary
+      * Responsibilities: Secretarying
   * _Organization and communication (how and when will you meet, other forms of contact, other routines (e.g. how should worked hours and results be reported), configuration management)_  
       **Communication:** Group communication happens via Slack  
       **Organization:** To keep track of when and where meetings are to be held the group uses Google Calendar  
