@@ -10,4 +10,3 @@
    - Should the swimlanes be visible in all columns?
    - What happens if we try ro remove swimlanes that contains cards?
 * How should cards (on the kanban board) in a column be sorted?
-* How should cards without changes during "long time" be handled?
