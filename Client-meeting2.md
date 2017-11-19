@@ -4,7 +4,6 @@ Notes for client meeting 2:
   - We should have local users.
   - multipel teams have own kanban board.
   - Everyone should be able to move cards.
-  - 
   - Sorting by artifacts number.
   - Have the possibility to reordering swimlanes.
   - If removing columns, the artifacts should be moved to default column or backlog. 
